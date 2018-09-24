@@ -1,4 +1,4 @@
-## Welcome to the 1718-2-LI61D-G16 wiki!
+## Welcome to the DAW Course wiki!
 
 Here you can get enough information about our Application, like its structure, functionalities and domain.
 
