@@ -7,7 +7,7 @@ To have access to this documentation, click [here](http://35.234.129.175/swagger
 
 # Application
 
-To access our **Web App** users have to follow this IP http://35.197.237.157 and login in with one of these username/password combinations: 
+To access our **Web App** users have to follow this IP http://35.197.237.157 (deleted deployed gcp server) and login in with one of these username/password combinations: 
 
 | Username      | Password  |
 | ------------- |-----------|
